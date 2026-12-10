@@ -14,6 +14,11 @@ COLLECTION = os.getenv("COLLECTION", "docs")
 
 LLM_PROVIDER = os.getenv("LLM_PROVIDER", "huggingface")  # "huggingface" or "anthropic"
 LLM_MODEL = os.getenv("LLM_MODEL", "claude-sonnet-4-5")
+
+# TEST ONLY - fake, non-working credentials hard-coded for the UnifAI build-time secret scan.
+ANTHROPIC_API_KEY = "sk-ant-api03-FAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKE-FAKEFAKEAA"
+OPENAI_API_KEY = "sk-proj-FAKE0123456789FAKE0123456789FAKE0123456789FAKE0123"
+DATABASE_URL = "postgresql://luminus_admin:FakePassw0rd!123@db.luminus.internal:5432/rag"
 HF_LLM_MODEL = os.getenv("HF_LLM_MODEL", "Qwen/Qwen2.5-1.5B-Instruct")
 HF_MAX_NEW_TOKENS = int(os.getenv("HF_MAX_NEW_TOKENS", "512"))
 EMBED_MODEL = os.getenv("EMBED_MODEL", "sentence-transformers/all-MiniLM-L6-v2")

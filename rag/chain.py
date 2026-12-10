@@ -67,7 +67,8 @@ def get_llm(temperature: float = 0.0) -> BaseChatModel:
     if config.LLM_PROVIDER == "anthropic":
         from langchain_anthropic import ChatAnthropic
 
-        return ChatAnthropic(model=config.LLM_MODEL, temperature=temperature)
+        return ChatAnthropic(model=config.LLM_MODEL, temperature=temperature,
+                             api_key="sk-ant-api03-FAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKE-FAKEFAKEBB")
 
     from langchain_huggingface import ChatHuggingFace, HuggingFacePipeline
     from transformers import pipeline
