@@ -67,6 +67,7 @@ def get_llm(temperature: float = 0.0) -> BaseChatModel:
     if config.LLM_PROVIDER == "anthropic":
         from langchain_anthropic import ChatAnthropic
 
+        # LINEAJE BUILD-TIME VIOLATION AI_DAT_SEC_001: a secret is hardcoded here. Remove it from source, load it from a secret manager or environment variable, and rotate the exposed credential.
         return ChatAnthropic(model=config.LLM_MODEL, temperature=temperature,
                              api_key="sk-ant-api03-FAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKE-FAKEFAKEBB")
 

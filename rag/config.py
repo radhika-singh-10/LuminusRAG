@@ -15,6 +15,8 @@ COLLECTION = os.getenv("COLLECTION", "docs")
 LLM_PROVIDER = os.getenv("LLM_PROVIDER", "huggingface")  # "huggingface" or "anthropic"
 LLM_MODEL = os.getenv("LLM_MODEL", "claude-sonnet-4-5")
 
+# LINEAJE BUILD-TIME VIOLATION AI_DAT_SEC_001: a secret is hardcoded here. Remove it from source, load it from a secret manager or environment variable, and rotate the exposed credential. (the secret is 1 line below)
+# LINEAJE BUILD-TIME VIOLATION AI_DAT_SEC_001: a secret is hardcoded here. Remove it from source, load it from a secret manager or environment variable, and rotate the exposed credential. (the secret is 2 lines below)
 # TEST ONLY - fake, non-working credentials hard-coded for the UnifAI build-time secret scan.
 ANTHROPIC_API_KEY = "sk-ant-api03-FAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKE-FAKEFAKEAA"
 OPENAI_API_KEY = "sk-proj-FAKE0123456789FAKE0123456789FAKE0123456789FAKE0123"
